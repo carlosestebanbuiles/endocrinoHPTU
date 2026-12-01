@@ -74,7 +74,7 @@
         const doc = Object.keys(s.asignacion).find((d) => s.asignacion[d].includes(n));
         const h = doc ? hor.dias.filter((dia) => !s.dias || s.dias.includes(dia)).map((dia) => {
           const j = hor.dias.indexOf(dia);
-          const r = reglas[dia];
+          const r = Object.assign({}, reglas, s.reglas || {})[dia];
           const quien = r ? r.docente : doc;
           const horas = (r && r.horas) || (hor.consulta[quien] || [])[j] || "";
           return `<span class="text-nowrap"><b>${dia.slice(0, 3)}</b> ${r ? `con ${esc(quien.split(" ")[0])} ` : ""}${esc(horas)}</span>`;
