@@ -24,15 +24,18 @@
     },
     {
       "nombre": "Juan Criado",
-      "programa": "Medicina Interna · R3"
+      "programa": "Medicina Interna · R3",
+      "nota": "Desde el 24 de diciembre rota sin compañero."
     },
     {
       "nombre": "James Ibarra",
-      "programa": "Psiquiatría · R4"
+      "programa": "Psiquiatría · R4 (hasta el 23 de diciembre)",
+      "nota": "Lunes y miércoles llega a las 9:00 a. m. (actividad del departamento de Psiquiatría). Viernes en la tarde: investigación."
     },
     {
       "nombre": "Luisa Ramírez",
-      "programa": "Psiquiatría · R3"
+      "programa": "Psiquiatría · R3 (hasta el 18 de diciembre)",
+      "nota": "Los viernes tiene actividad académica en la universidad; solo asiste el viernes 18 de diciembre."
     }
   ],
   "semanas": [
@@ -104,10 +107,9 @@
         "Jueves"
       ],
       "asignacion": {
-        "Clara Arango": [
+        "Carlos Builes": [
           "Juan Criado",
-          "James Ibarra",
-          "Luisa Ramírez"
+          "James Ibarra"
         ]
       }
     },
@@ -128,10 +130,8 @@
         }
       },
       "asignacion": {
-        "Carlos Builes": [
-          "Juan Criado",
-          "James Ibarra",
-          "Luisa Ramírez"
+        "Carolina Prieto": [
+          "Juan Criado"
         ]
       }
     }
