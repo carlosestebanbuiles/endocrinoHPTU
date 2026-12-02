@@ -81,7 +81,7 @@
         }).join(" · ") : "";
         return `<tr class="${i === idx ? "semana-actual" : ""}"><td class="text-nowrap">${esc(s.etiqueta)}${i === idx ? ` <span class="badge text-bg-success">${estado}</span>` : ""}</td><td class="fw-semibold">${doc ? esc(doc) : "—"}</td><td class="small">${h}</td></tr>`;
       }).join("");
-      out.innerHTML = `<div class="small opacity-75 mb-2">${esc(r.programa)}</div>
+      out.innerHTML = `<div class="small opacity-75 mb-1">${esc(r.programa)}</div>${r.nota ? `<div class="small mb-2"><i class="bi bi-info-circle"></i> ${esc(r.nota)}</div>` : ""}
         <div class="table-responsive"><table class="table table-sm mb-0"><thead><tr><th>Semana</th><th>Docente</th><th>Horario de consulta (con quién y cuándo)</th></tr></thead><tbody>${filas}</tbody></table></div>`;
     });
   }).catch(() => {
