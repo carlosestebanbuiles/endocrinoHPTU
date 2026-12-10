@@ -5,6 +5,7 @@ project:
     - assets/sesiones.js
     - assets/*.png
     - assets/distribucion.js
+    - assets/radar.js
     - datos/*.json
 
 lang: es

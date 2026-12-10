@@ -1,0 +1,14 @@
+---
+title: "Lecturas recomendadas"
+subtitle: "Selección de artículos recientes para residentes y fellows"
+---
+
+Cada mes se escogen algunos artículos recientes de endocrinología y de métodos de investigación que vale la pena leer durante la rotación. La selección parte de búsquedas periódicas en PubMed y otras fuentes, y la revisa el Dr. Carlos Builes-Montaño antes de publicarla.
+
+::: {.callout-note appearance="simple"}
+Las síntesis se escriben a partir de los resúmenes de los artículos. Verifica siempre en la fuente original antes de citar.
+:::
+
+::: {#radar-app}
+Cargando lecturas…
+:::
