@@ -1,4 +1,20 @@
 {
-  "actualizado": "",
-  "articulos": []
+  "actualizado": "2026-12-18",
+  "articulos": [
+    {
+      "id": "pmid-43045815",
+      "titulo": "Imaging for localizing and therapeutic management of primary aldosteronism: the primary aldosteronism imaging outcome consensus",
+      "revista": "Nat Rev Endocrinol",
+      "fecha": "2026-11-17",
+      "autores": "Völter F et al.",
+      "enlace": "https://doi.org/10.1038/s41574-026-01325-x",
+      "temas": [
+        "Hueso y suprarrenal"
+      ],
+      "tipo": "Guía o declaración",
+      "sintesis": "Consenso internacional PAIO sobre imágenes (TC, RM y medicina nuclear) para localizar y decidir cirugía en el aldosteronismo primario.",
+      "comentario": "",
+      "seleccion": "2026-12-12"
+    }
+  ]
 }

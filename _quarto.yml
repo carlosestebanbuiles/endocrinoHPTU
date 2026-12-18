@@ -31,6 +31,8 @@ website:
         text: Pregrado
       - href: club.qmd
         text: Club de revistas
+      - href: lecturas.qmd
+        text: Lecturas
       - href: recursos.qmd
         text: Recursos
     right:
