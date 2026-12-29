@@ -26,4 +26,4 @@ Abre `club/sesiones.yml`, copia un bloque, cambia la fecha, el artículo y el au
 
 1. Después del primer push, espera a que termine la acción **Publicar sitio** (pestaña *Actions*).
 2. En *Settings → Pages*, elige **Deploy from a branch**, rama `gh-pages`, carpeta `/ (root)`.
-3. El sitio queda en `https://carlosestebanbuiles.github.io/endocrinoHPTU/`.
+3. El sitio queda en `https://endocrino.methodos.dev/` (la dirección de github.io redirige; el dominio lo fija el archivo `CNAME`).

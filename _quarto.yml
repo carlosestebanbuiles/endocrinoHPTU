@@ -2,6 +2,7 @@ project:
   type: website
   output-dir: _site
   resources:
+    - CNAME
     - assets/sesiones.js
     - assets/*.png
     - assets/distribucion.js
@@ -14,6 +15,7 @@ website:
   title: "Endocrino HPTU"
   favicon: assets/icono-hptu.png
   description: "Rotación de Endocrinología · Hospital Pablo Tobón Uribe"
+  site-url: https://endocrino.methodos.dev
   search: true
   page-navigation: true
   navbar:
