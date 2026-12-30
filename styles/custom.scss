@@ -97,3 +97,6 @@ table.schedule td, table.schedule th { vertical-align: top; }
   .navbar-logo { max-height: 34px !important; width: auto !important; max-width: none !important; }
   .navbar-brand-container { flex-shrink: 0; max-width: none !important; }
 }
+
+/* Marca de methodos al pie */
+.nav-footer a.mth{display:inline-flex;align-items:center;min-height:32px;color:inherit;text-decoration:none}
